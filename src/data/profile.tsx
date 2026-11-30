@@ -7,7 +7,7 @@ export const profile: Profile = {
     lead: "I build web products that",
     words: ["think", "scale", "ship", "learn"],
   },
-  bio: "Placeholder: a 2-3 line bio goes here. We'll replace it with yours.",
+  bio: "Full-stack engineer building real-time, multi-user web apps with Next.js, Express and PostgreSQL. Professional experience since August 2025, plus deployed projects like OpsFlow and AlmaHotels.",
   email: "harshbarai52@gmail.com", // confirm this one
   education: "B.Tech, Pune University",
   location: "India",

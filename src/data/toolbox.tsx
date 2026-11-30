@@ -1,6 +1,5 @@
 import type { Toolbox } from "../types";
 
-// Placeholder content: edit names and notes to match what you actually use.
 export const toolbox: Toolbox = {
   headline: "The gear I carry down, and why I trust it.",
   groups: [
@@ -26,7 +25,9 @@ export const toolbox: Toolbox = {
         { name: "Node.js", note: "APIs and server-side logic" },
         { name: "REST APIs", note: "Clean contracts between front and back" },
         { name: "PostgreSQL", note: "Relational data modelling" },
-        { name: "MongoDB", note: "Flexible document storage" },
+        { name: "Express.js", note: "Typed APIs, middleware, RBAC" },
+        { name: "Prisma", note: "Schemas and migrations" },
+        { name: "WebSockets", note: "Live, real-time game state" },
       ],
     },
     {
@@ -35,7 +36,7 @@ export const toolbox: Toolbox = {
       depth: 680,
       blurb: "Using models as a product feature, not a gimmick.",
       tools: [
-        { name: "LLM APIs", note: "Chat, tool use and structured output" },
+        { name: "Claude API", note: "Chat, tool use and streaming" },
         { name: "Prompt design", note: "Reliable, testable instructions" },
         { name: "RAG", note: "Grounding answers in your own data" },
       ],
@@ -46,10 +47,10 @@ export const toolbox: Toolbox = {
       depth: 880,
       blurb: "How the work gets shipped.",
       tools: [
-        { name: "Git & GitHub", note: "Small commits, clear history" },
+        { name: "Git & GitHub", note: "Team workflows and CI/CD" },
         { name: "VS Code", note: "Daily editor" },
         { name: "Vercel", note: "Deploys and previews" },
-        { name: "Figma", note: "Wireframes before code" },
+        { name: "Render", note: "API and database hosting" },
       ],
     },
   ],
