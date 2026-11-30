@@ -48,7 +48,7 @@ Full-Stack Developer
 
 Building scalable web applications, experimenting with AI, and occasionally convincing CSS to behave.
 
-- GitHub: [Your GitHub](https://github.com/harshbarai2516)
-- LinkedIn: [Your LinkedIn](www.linkedin.com/in/harsh-barai-86abb5185)
-- Portfolio: [Your Website](https://example.com/)
+- GitHub: [GitHub](https://github.com/harshbarai2516)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/harsh-barai-86abb5185)
+- Portfolio: [Live site](https://portfolio-phi-six-zwszh3h77p.vercel.app/)
 - Email: `harshbarai52@gmail.com`
