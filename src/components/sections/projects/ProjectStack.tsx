@@ -47,10 +47,16 @@ function StackedCard({ project, index, total, progress }: CardProps) {
   const scale = useTransform(progress, input, last ? [1, 1, 1] : [1, 0.965, 0.9]);
   const y = useTransform(progress, input, last ? [0, 0, 0] : [0, -14, -44]);
 
+  // Only a card that is still visible may take clicks.
+  const pointerEvents = useTransform(opacity, (v) => (v > 0.15 ? "auto" : "none"));
+
   return (
-    <div className="sticky top-0 flex h-svh items-center pb-8 pt-24">
+    // pointer-events-none: this full-screen sticky wrapper is transparent, but
+    // the next card's wrapper slides over this one and was swallowing every
+    // click on its buttons.
+    <div className="pointer-events-none sticky top-0 flex h-svh items-center pb-8 pt-24">
       <motion.div
-        style={{ opacity, scale, y }}
+        style={{ opacity, scale, y, pointerEvents }}
         className="w-full origin-top will-change-transform"
       >
         <FeaturedCard project={project} index={index} total={total} />
