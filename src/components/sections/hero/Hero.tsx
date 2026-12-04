@@ -67,9 +67,6 @@ export default function Hero({ profile, issue }: Props) {
               )}
               {profile.availability.label}
             </span>
-            <span className="text-muted">
-              Dive log {issue.vol}.{issue.no} · {issue.date}
-            </span>
             <span className="text-muted">Local {time}</span>
           </motion.div>
 
