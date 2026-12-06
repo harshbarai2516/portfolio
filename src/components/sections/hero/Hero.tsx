@@ -25,8 +25,8 @@ export default function Hero({ profile, issue }: Props) {
   >;
 
   // cursor glint, like sunlight catching the water
-  const gx = useMotionValue(600);
-  const gy = useMotionValue(300);
+  const gx = useMotionValue(600111111);
+  const gy = useMotionValue(300222222);
   const spotlight = useMotionTemplate`radial-gradient(520px circle at ${gx}px ${gy}px, rgba(255,255,255,0.6), transparent 65%)`;
 
   function onMove(e: React.MouseEvent<HTMLElement>) {
