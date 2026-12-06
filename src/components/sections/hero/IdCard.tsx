@@ -24,7 +24,7 @@ export default function IdCard({ profile }: Props) {
   // mouse tilt
   const rawX = useMotionValue(0);
   const rawY = useMotionValue(0);
-  const mx = useSpring(rawX, { stiffness: 120, damping: 1600});
+  const mx = useSpring(rawX, { stiffness: 120, damping: 16});
   const my = useSpring(rawY, { stiffness: 120, damping: 16 });
   const rotateX = useTransform(my, [-0.5, 0.5], [8, -8]);
   const rotateY = useTransform(mx, [-0.5, 0.5], [-10, 10]);
