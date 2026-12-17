@@ -3,7 +3,25 @@
 export default function Chest({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 200 150" aria-hidden className={className} fill="none" overflow="visible">
-    
+      <defs>
+        <linearGradient id="ch-wood" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#8a5a34" />
+          <stop offset="1" stopColor="#4a2d18" />
+        </linearGradient>
+        <linearGradient id="ch-lid" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#a56d3e" />
+          <stop offset="1" stopColor="#6b4125" />
+        </linearGradient>
+        <linearGradient id="ch-gold" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#ffe29a" />
+          <stop offset="1" stopColor="#c9921f" />
+        </linearGradient>
+        <radialGradient id="ch-beam" cx="50%" cy="100%" r="80%">
+          <stop offset="0" stopColor="#ffe9a8" stopOpacity="0.95" />
+          <stop offset="0.5" stopColor="#ffd25e" stopOpacity="0.35" />
+          <stop offset="1" stopColor="#ffd25e" stopOpacity="0" />
+        </radialGradient>
+      </defs>
 
       {/* light pouring out of the open chest */}
       <g className="chest-glow">
