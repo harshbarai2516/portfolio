@@ -70,7 +70,22 @@ export default function Hero({ profile, issue }: Props) {
             <span className="text-muted">Local {time}</span>
           </motion.div>
 
-        
+          <h1
+            aria-label={profile.name}
+            className="mt-6 flex flex-wrap gap-x-[0.28em] text-[clamp(2.75rem,6.5vw,5.5rem)] font-black uppercase leading-[0.95] tracking-tight"
+          >
+            <RevealText text={first} />
+            <RevealText text={last} delay={0.25} className="text-outline" />
+          </h1>
+
+          <motion.span
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.8, duration: 0.5, ease: easeOutExpo }}
+            className="mt-6 inline-block -rotate-2 bg-accent px-3 py-1 font-mono text-xs uppercase tracking-widest text-paper"
+          >
+            {profile.role}
+          </motion.span>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
