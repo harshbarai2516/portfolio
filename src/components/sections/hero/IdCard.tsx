@@ -35,7 +35,20 @@ export default function IdCard({ profile }: Props) {
     rawY.set((e.clientY - r.top) / r.height - 0.5);
   }
 
+  function onLeave() {
+    rawX.set(0);
+    rawY.set(0);
+  }
 
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(profile.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {
+      // clipboard blocked by the browser: ignore
+    }
+  }
 
   return (
     <div className="flex flex-col items-center">
