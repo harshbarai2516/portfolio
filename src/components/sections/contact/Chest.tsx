@@ -24,24 +24,10 @@ export default function Chest({ className = "" }: { className?: string }) {
       </defs>
 
       {/* light pouring out of the open chest */}
-      <g className="chest-glow">
-        <path d="M44 66 L-10 -70 L210 -70 L156 66 Z" fill="url(#ch-beam)" />
-        <g fill="#fff6cf">
-          <circle cx="62" cy="20" r="2.4" />
-          <circle cx="104" cy="-6" r="3" />
-          <circle cx="142" cy="24" r="2.2" />
-          <circle cx="86" cy="42" r="1.8" />
-        </g>
-      </g>
+  
 
       {/* treasure */}
-      <g stroke="#9a6a12" strokeWidth="1.2">
-        <ellipse cx="62" cy="64" rx="14" ry="5" fill="url(#ch-gold)" />
-        <ellipse cx="90" cy="60" rx="16" ry="5.5" fill="url(#ch-gold)" />
-        <ellipse cx="118" cy="63" rx="14" ry="5" fill="url(#ch-gold)" />
-        <ellipse cx="140" cy="66" rx="12" ry="4.5" fill="url(#ch-gold)" />
-      </g>
-
+    
       {/* base */}
       <rect x="22" y="66" width="156" height="70" rx="8" fill="url(#ch-wood)" stroke="#2a1608" strokeWidth="2" />
       <path d="M22 92 H178" stroke="#2a1608" strokeOpacity="0.5" strokeWidth="2" />
