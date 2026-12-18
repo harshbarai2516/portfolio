@@ -221,14 +221,7 @@ export default function IdCard({ profile }: Props) {
       </motion.div>
 
       {/* keyboard-friendly flip control */}
-      <button
-        type="button"
-        onClick={() => setFlipped((f) => !f)}
-        aria-pressed={flipped}
-        className="mt-8 font-mono text-xs uppercase tracking-widest underline-offset-4 hover:text-accent hover:underline"
-      >
-        {flipped ? "Show front" : "Flip card ↻"}
-      </button>
+   
     </div>
   );
 }
