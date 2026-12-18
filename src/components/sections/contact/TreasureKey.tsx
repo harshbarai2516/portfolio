@@ -71,7 +71,24 @@ export default function TreasureKey({ className = "" }: { className?: string }) 
             : "transform 0.9s cubic-bezier(0.55, 0, 0.25, 1), opacity 0.4s ease 0.9s",
       }}
     >
-      
+      <span className="key-glow key-bob block">
+        <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden fill="none">
+          <defs>
+            <linearGradient id="key-gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stopColor="#ffe9a8" />
+              <stop offset="1" stopColor="#c9921f" />
+            </linearGradient>
+          </defs>
+          {/* bow (the ring you hold) */}
+          <circle cx="16" cy="32" r="11" stroke="url(#key-gold)" strokeWidth="5" />
+          <circle cx="16" cy="32" r="4" fill="#9a6a12" fillOpacity="0.5" />
+          {/* shaft */}
+          <rect x="26" y="29.5" width="34" height="5" rx="2.5" fill="url(#key-gold)" />
+          {/* bit (the teeth) */}
+          <rect x="46" y="34" width="5" height="10" rx="1.5" fill="url(#key-gold)" />
+          <rect x="54" y="34" width="5" height="7" rx="1.5" fill="url(#key-gold)" />
+        </svg>
+      </span>
 
       <span className="pointer-events-none absolute left-1/2 top-full mt-0.5 -translate-x-1/2 whitespace-nowrap font-mono text-[9px] uppercase tracking-[0.2em] text-[#ffe29a] opacity-70 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
         {flying ? "Surfacing…" : "Take the key"}

@@ -47,30 +47,9 @@ export default function ContactSection({ profile, contact }: Props) {
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
         {/* LEFT: the pitch */}
         <div className="min-w-0 lg:col-span-6">
-          <Reveal>
-            <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-glow">
-              ◎ Mariana Trench · Challenger Deep
-            </p>
-            <h3 className="mt-4 break-words text-4xl font-black uppercase leading-[0.98] tracking-tight sm:text-5xl lg:text-6xl">
-              {contact.headline}
-            </h3>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
-              {contact.blurb}
-            </p>
-          </Reveal>
+          
 
-          <Reveal delay={0.1}>
-            <ul className="mt-8 flex flex-wrap gap-2">
-              {facts.map((f) => (
-                <li
-                  key={f.k}
-                  className="rounded-full border border-white/20 bg-white/[0.05] px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-white/75"
-                >
-                  {f.k} <span className="text-glow">· {f.v}</span>
-                </li>
-              ))}
-            </ul>
-          </Reveal>
+        
         </div>
 
         {/* RIGHT: the message in a bottle */}
