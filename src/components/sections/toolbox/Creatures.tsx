@@ -14,7 +14,11 @@ function Jellyfish({ excited, className = "" }: Props) {
       fill="none"
     >
       <defs>
-      
+        <radialGradient id="jf-dome" cx="45%" cy="25%" r="85%">
+          <stop offset="0" stopColor="#d9c9ff" stopOpacity="0.95" />
+          <stop offset="0.5" stopColor="#8f6bff" stopOpacity="0.8" />
+          <stop offset="1" stopColor="#3a2aa8" stopOpacity="0.75" />
+        </radialGradient>
         <linearGradient id="jf-arm" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#b79bff" />
           <stop offset="1" stopColor="#5ff2e0" stopOpacity="0.15" />
