@@ -34,9 +34,6 @@ export default function ProjectsSection({ data }: Props) {
         </span>
       </div>
 
-      <div className="mt-10">
-        <ProjectStack projects={featured} />
-      </div>
 
       <Archive projects={archive} />
     </Section>
