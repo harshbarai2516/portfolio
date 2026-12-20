@@ -9,6 +9,27 @@ export default function Diver({ className = "" }: { className?: string }) {
       fill="none"
       overflow="visible"
     >
+      <defs>
+        <radialGradient id="dv-brass" cx="35%" cy="30%" r="80%">
+          <stop offset="0" stopColor="#ffe29a" />
+          <stop offset="0.45" stopColor="#d6a24e" />
+          <stop offset="1" stopColor="#8a5a1c" />
+        </radialGradient>
+        <linearGradient id="dv-collar" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#e7b95f" />
+          <stop offset="1" stopColor="#8a5a1c" />
+        </linearGradient>
+        <radialGradient id="dv-glass" cx="40%" cy="35%" r="75%">
+          <stop offset="0" stopColor="#bff7ff" />
+          <stop offset="0.55" stopColor="#2aa6c8" />
+          <stop offset="1" stopColor="#06304f" />
+        </radialGradient>
+        <linearGradient id="dv-suit" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stopColor="#0a3a5a" />
+          <stop offset="0.5" stopColor="#0f5a85" />
+          <stop offset="1" stopColor="#0a3a5a" />
+        </linearGradient>
+      </defs>
 
       {/* arms */}
       <path d="M17 46 C6 52 6 63 10 71" stroke="#0b4468" strokeWidth="9" strokeLinecap="round" />
