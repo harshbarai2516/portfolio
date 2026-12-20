@@ -49,6 +49,38 @@ export default function ProfileSection({ profile, about }: Props) {
           </div>
         </div>
 
+        <Reveal className="min-w-0 lg:col-span-5" delay={0.15}>
+          <aside
+            className="overflow-hidden rounded-2xl border border-white/25 backdrop-blur-sm"
+            style={{ background: "rgba(4,38,61,0.55)" }}
+          >
+            <p className="flex items-center justify-between gap-4 border-b border-white/20 px-5 py-3 font-mono text-[11px] font-bold uppercase tracking-[0.2em]">
+              <span className="flex items-center gap-3">
+                <span className="relative inline-flex h-2.5 w-2.5">
+                  <span className="sonar-ring" />
+                  <span className="relative h-2.5 w-2.5 rounded-full bg-glow" />
+                </span>
+                Dive log
+              </span>
+              <span className="text-glow">Cert. 001</span>
+            </p>
+            <dl>
+              {facts.map((f) => (
+                <div
+                  key={f.label}
+                  className="flex items-baseline justify-between gap-6 border-b border-white/15 px-5 py-4 last:border-b-0"
+                >
+                  <dt className="shrink-0 font-mono text-[11px] uppercase tracking-[0.2em] text-white/70">
+                    {f.label}
+                  </dt>
+                  <dd className="min-w-0 break-words text-right font-bold">
+                    {f.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </aside>
+        </Reveal>
       </div>
 
       <div className="mt-20 grid gap-5 md:grid-cols-3">

@@ -13,56 +13,7 @@ function Jellyfish({ excited, className = "" }: Props) {
       className={`creature ${excited ? "is-excited" : ""} ${className}`}
       fill="none"
     >
-      <defs>
-        <radialGradient id="jf-dome" cx="45%" cy="25%" r="85%">
-          <stop offset="0" stopColor="#d9c9ff" stopOpacity="0.95" />
-          <stop offset="0.5" stopColor="#8f6bff" stopOpacity="0.8" />
-          <stop offset="1" stopColor="#3a2aa8" stopOpacity="0.75" />
-        </radialGradient>
-        <linearGradient id="jf-arm" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#b79bff" />
-          <stop offset="1" stopColor="#5ff2e0" stopOpacity="0.15" />
-        </linearGradient>
-        <radialGradient id="jf-halo" cx="50%" cy="40%" r="50%">
-          <stop offset="0" stopColor="#8f6bff" stopOpacity="0.4" />
-          <stop offset="1" stopColor="#8f6bff" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-      <g className="c-bob">
-        <circle cx="100" cy="95" r="95" fill="url(#jf-halo)" />
-
-        {/* long trailing arms */}
-        <g strokeLinecap="round" fill="none" stroke="url(#jf-arm)">
-          <path className="c-sway" strokeWidth="5" d="M62 108 C52 140 74 160 62 196 C56 216 68 232 63 246" />
-          <path className="c-sway c-sway-b" strokeWidth="4" d="M84 112 C94 146 74 168 88 202 C94 220 84 236 90 248" />
-          <path className="c-sway c-sway-c" strokeWidth="5" d="M112 112 C104 144 126 166 112 200 C106 220 118 234 112 248" />
-          <path className="c-sway" strokeWidth="4" d="M138 108 C148 138 128 160 142 192 C148 210 138 226 144 240" />
-        </g>
-        {/* frilly oral arms */}
-        <g strokeLinecap="round" fill="none" stroke="#e6dcff" strokeOpacity="0.9">
-          <path className="c-sway c-sway-b" strokeWidth="7" d="M92 108 C86 128 98 138 92 158" />
-          <path className="c-sway" strokeWidth="7" d="M108 108 C114 128 102 138 108 158" />
-        </g>
-
-        {/* dome */}
-        <g className="c-dome">
-          <path
-            d="M26 104 C24 42 66 10 100 10 C134 10 176 42 174 104 Q154 120 134 104 Q114 120 94 104 Q74 120 54 104 Q40 112 26 104 Z"
-            fill="url(#jf-dome)"
-            stroke="#e6dcff"
-            strokeOpacity="0.55"
-            strokeWidth="1.5"
-          />
-          <path d="M52 62 C58 36 80 24 100 24" stroke="#ffffff" strokeOpacity="0.55" strokeWidth="5" strokeLinecap="round" />
-          <g fill="#5ff2e0" fillOpacity="0.85">
-            <circle cx="78" cy="72" r="3.4" />
-            <circle cx="104" cy="58" r="4.2" />
-            <circle cx="126" cy="78" r="3" />
-            <circle cx="96" cy="86" r="2.6" />
-            <circle cx="146" cy="64" r="2.4" />
-          </g>
-        </g>
-      </g>
+     
     </svg>
   );
 }
