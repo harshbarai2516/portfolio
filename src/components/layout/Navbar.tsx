@@ -97,7 +97,37 @@ export default function Navbar({ name, items, cta }: Props) {
         </div>
       </nav>
 
-     
+      <AnimatePresence>
+        {open && (
+          <motion.ul
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            className="mx-auto mt-2 max-w-4xl rounded-3xl border border-ink/15 bg-paper/95 p-4 backdrop-blur-md md:hidden"
+          >
+            {items.map((item) => (
+              <li key={item.href} className="border-b border-ink/10">
+                <a
+                  href={item.href}
+                  onClick={() => setOpen(false)}
+                  className="block py-3 font-mono text-sm uppercase tracking-widest"
+                >
+                  <span className="text-accent">§{item.num}</span> {item.label}
+                </a>
+              </li>
+            ))}
+            <li className="pt-3">
+              <a
+                href={cta.href}
+                onClick={() => setOpen(false)}
+                className="block rounded-full bg-accent py-3 text-center font-mono text-sm uppercase tracking-widest text-paper"
+              >
+                {cta.label}
+              </a>
+            </li>
+          </motion.ul>
+        )}
+      </AnimatePresence>
     </header>
   );
 }
