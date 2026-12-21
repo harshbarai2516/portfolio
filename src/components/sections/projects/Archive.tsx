@@ -7,12 +7,7 @@ export default function Archive({ projects }: { projects: Project[] }) {
 
   return (
     <div className="mt-24">
-      <div className="flex items-center justify-between gap-4 border-y border-white/25 py-2 font-mono text-[11px] font-bold uppercase tracking-[0.25em]">
-        <span>The sunken archive</span>
-        <span className="text-glow">
-          {String(projects.length).padStart(2, "0")} wrecks
-        </span>
-      </div>
+     
 
       <ul className="divide-y divide-white/10">
         {projects.map((p) => (

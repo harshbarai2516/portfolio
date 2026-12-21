@@ -83,7 +83,19 @@ export default function ProfileSection({ profile, about }: Props) {
         </Reveal>
       </div>
 
-      
+      <div className="mt-20 grid gap-5 md:grid-cols-3">
+        {about.principles.map((pr, i) => (
+          <Reveal key={pr.title} delay={0.1 * i} className="min-w-0">
+            <div className="group h-full rounded-2xl border border-white/20 bg-white/[0.07] p-6 transition-colors duration-300 hover:border-glow/60 hover:bg-white/[0.12]">
+              <p className="font-mono text-xs uppercase tracking-widest text-glow">
+                0{i + 1}
+              </p>
+              <h3 className="mt-3 text-2xl font-black">{pr.title}</h3>
+              <p className="mt-2 text-white/90">{pr.text}</p>
+            </div>
+          </Reveal>
+        ))}
+      </div>
     </Section>
   );
 }
