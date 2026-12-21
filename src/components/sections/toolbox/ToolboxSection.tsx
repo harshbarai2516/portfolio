@@ -9,6 +9,11 @@ type Props = { toolbox: Toolbox };
 export default function ToolboxSection({ toolbox }: Props) {
   const content = (
     <>
+      <Reveal>
+        <p className="max-w-3xl text-3xl font-bold leading-tight sm:text-4xl">
+          {toolbox.headline}
+        </p>
+      </Reveal>
 
       <div className="mt-14 border-b border-white/20">
         {toolbox.groups.map((group, gi) => (
