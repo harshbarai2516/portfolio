@@ -57,7 +57,40 @@ export default function ToolHabitat({ group, index }: Props) {
         onPointerLeave={onLeave}
         className="grid items-center gap-8 border-t border-white/20 py-10 lg:grid-cols-12 lg:gap-12 lg:py-14"
       >
-        
+        {/* the creature */}
+        <div className={`relative min-w-0 lg:col-span-4 ${flip ? "lg:order-2" : ""}`}>
+          <div
+            aria-hidden
+            className="absolute left-1/2 top-1/2 h-56 w-56 -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl"
+            style={{ background: halo[kind] }}
+          />
+          {active !== null && (
+            <div
+              aria-hidden
+              className="pointer-events-none absolute left-1/2 top-[44%] h-36 w-36 -translate-x-1/2 -translate-y-1/2"
+            >
+              <span className="sonar-ring" />
+              <span className="sonar-ring" style={{ animationDelay: "-1.6s" }} />
+            </div>
+          )}
+          <div
+            style={{
+              transform:
+                "translate3d(calc(var(--mx, 0) * 16px), calc(var(--my, 0) * 10px), 0)",
+              transition: "transform 0.7s cubic-bezier(0.22, 1, 0.36, 1)",
+            }}
+          >
+            <Creature
+              kind={kind}
+              excited={active !== null}
+              className="relative mx-auto h-56 w-full sm:h-64"
+            />
+          </div>
+          <p className="relative mt-3 text-center font-mono text-[11px] uppercase tracking-[0.25em] text-white/75">
+            {group.depth !== undefined ? `${formatDepth(group.depth)} · ` : ""}
+            {species[kind]}
+          </p>
+        </div>
 
         {/* the kit */}
         <div className={`min-w-0 lg:col-span-8 ${flip ? "lg:order-1" : ""}`}>
