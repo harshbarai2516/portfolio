@@ -54,7 +54,19 @@ export default function Chest({ className = "" }: { className?: string }) {
       <rect x="98.2" y="88" width="3.6" height="8" rx="1.6" fill="#4a2d18" />
 
       {/* lid */}
-    
+      <g className="chest-lid">
+        <path
+          d="M22 66 C22 24 50 12 100 12 C150 12 178 24 178 66 Z"
+          fill="url(#ch-lid)"
+          stroke="#2a1608"
+          strokeWidth="2"
+        />
+        <path d="M22 66 C22 24 50 12 100 12 C150 12 178 24 178 66" stroke="#3a3f46" strokeWidth="0" />
+        <rect x="22" y="40" width="14" height="26" fill="#3a3f46" stroke="#1c2024" strokeWidth="1.5" />
+        <rect x="164" y="40" width="14" height="26" fill="#3a3f46" stroke="#1c2024" strokeWidth="1.5" />
+        <path d="M60 22 C80 16 120 16 140 22" stroke="#ffffff" strokeOpacity="0.22" strokeWidth="4" strokeLinecap="round" />
+        <rect x="22" y="58" width="156" height="8" rx="3" fill="#3a3f46" stroke="#1c2024" strokeWidth="1.5" />
+      </g>
     </svg>
   );
 }
